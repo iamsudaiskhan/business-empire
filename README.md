@@ -40,4 +40,4 @@ One test makes 12,000 random moves and checks after each one that no rule is bro
 
 ## Background
 
-I wrote the first version in July 2025. This one is a rewrite with fewer screens, clearer rules and tests.
+This is a rewrite of an older Pygame game with the same name. The code here is new, with fewer screens, clearer rules and tests.
